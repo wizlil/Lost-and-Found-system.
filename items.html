@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>All Items - Lost & Found Management</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+
+        <h2>📦 Lost & Found</h2>
+
+        <a href="index.html">🏠 Dashboard</a>
+
+        <a href="report.html">📝 Report Item</a>
+
+        <a href="items.html" class="active">🔍 All Items</a>
+
+        <a href="contact.html">📞 Contact</a>
+
+    </div>
+
+
+    <!-- Main Content -->
+    <div class="main">
+
+        <header>
+
+            <h1>All Items</h1>
+
+            <p>
+                Search, filter, edit, and manage reported items.
+            </p>
+
+        </header>
+
+
+        <!-- Item List Section -->
+        <section class="items">
+
+            <h2>Item List</h2>
+
+
+            <!-- Search and Filter -->
+            <div class="toolbar">
+
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search name, category or location"
+                >
+
+                <select id="filterStatus">
+
+                    <option value="All">All Status</option>
+
+                    <option value="Lost">Lost</option>
+
+                    <option value="Found">Found</option>
+
+                    <option value="Returned">Returned</option>
+
+                </select>
+
+            </div>
+
+
+            <!-- Item Table -->
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>Item</th>
+                            <th>Category</th>
+                            <th>Location</th>
+                            <th>Date</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="itemList">
+
+                        <!-- JavaScript will create item rows here -->
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+            <!-- Empty Message -->
+            <p id="emptyMessage" class="empty">
+
+                No items found.
+
+            </p>
+
+        </section>
+
+    </div>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

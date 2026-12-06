@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard - Lost & Found Management</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>📦 Lost & Found</h2>
+    <nav>
+        <a href="index.html" class="active">🏠 Dashboard</a>
+        <a href="report.html">📝 Report Item</a>
+        <a href="items.html">📦 All Items</a>
+        <a href="contact.html">📞 Contact</a>
+    </nav>
+</div>
+
+<div class="main">
+    <header>
+        <h1>Dashboard</h1>
+        <p>Welcome to Lost & Found Management System</p>
+    </header>
+
+    <section class="stats">
+        <div class="card"><h3>Total Items</h3><h2 id="totalItems">0</h2></div>
+        <div class="card"><h3>Lost Items</h3><h2 id="lostItems">0</h2></div>
+        <div class="card"><h3>Found Items</h3><h2 id="foundItems">0</h2></div>
+        <div class="card"><h3>Returned Items</h3><h2 id="returnedItems">0</h2></div>
+    </section>
+
+    <section class="items">
+        <h2>Quick Actions</h2>
+        <a class="btn" href="report.html">Report an Item</a>
+        <a class="btn" href="items.html">View All Items</a>
+    </section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

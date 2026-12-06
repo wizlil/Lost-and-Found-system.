@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Report Item - Lost & Found</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+        <h2>📦 Lost & Found</h2>
+
+        <nav>
+            <a href="index.html">🏠 Dashboard</a>
+            <a href="report.html" class="active">📝 Report Item</a>
+            <a href="items.html">📦 All Items</a>
+            <a href="contact.html">📞 Contact</a>
+        </nav>
+
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main class="main report">
+
+        <h1>Report Lost or Found Item</h1>
+
+        <form id="reportForm">
+
+            <h2 id="formTitle">Report New Item</h2>
+
+            <!-- ITEM NAME -->
+            <div class="form-group">
+
+                <label for="itemName">📦 Item Name</label>
+
+                <input
+                    type="text"
+                    id="itemName"
+                    placeholder="Enter item name (e.g. Black Wallet)"
+                    minlength="2"
+                    maxlength="80"
+                    required
+                >
+
+                <small class="input-hint">
+                    Enter the name of the lost or found item.
+                </small>
+
+            </div>
+
+            <!-- CATEGORY -->
+            <div class="form-group">
+
+                <label for="itemCategory">📂 Category</label>
+
+                <select id="itemCategory" required>
+
+                    <option value="">Select Category</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="Documents">Documents</option>
+                    <option value="Clothing">Clothing</option>
+                    <option value="Accessories">Accessories</option>
+                    <option value="Others">Others</option>
+
+                </select>
+
+            </div>
+
+            <!-- ITEM STATUS -->
+            <div class="form-group">
+
+                <label for="itemStatus">📌 Item Status</label>
+
+                <select id="itemStatus" required>
+
+                    <option value="">Select Status</option>
+                    <option value="Lost">Lost</option>
+                    <option value="Found">Found</option>
+
+                </select>
+
+            </div>
+
+            <!-- LOCATION -->
+            <div class="form-group">
+
+                <label for="itemLocation">📍 Location</label>
+
+                <input
+                    type="text"
+                    id="itemLocation"
+                    placeholder="Where was it lost or found?"
+                    required
+                >
+
+            </div>
+
+            <!-- DATE -->
+            <div class="form-group">
+
+                <label for="itemDate">📅 Date</label>
+
+                <input
+                    type="date"
+                    id="itemDate"
+                    required
+                >
+
+            </div>
+
+            <!-- CONTACT -->
+           
+<div class="form-group">
+
+    <label for="itemContact">📞 Contact Number</label>
+
+    <input
+        type="tel"
+        id="itemContact"
+        placeholder="Enter phone number (e.g. 01712345678)"
+        inputmode="numeric"
+        pattern="\+?[0-9]{7,15}"
+        maxlength="16"
+        autocomplete="tel"
+        oninput="this.value = this.value.replace(/[^0-9+]/g, '').replace(/(?!^)\+/g, '')"
+        title="Enter 7 to 15 digits. Only numbers and an optional leading + are allowed."
+        required
+    >
+
+    <small class="input-hint">
+        Only phone numbers are allowed. No letters.
+    </small>
+
+</div>
+
+
+            <!-- DESCRIPTION -->
+            <div class="form-group full-width">
+
+                <label for="itemDescription">📝 Description</label>
+
+                <textarea
+                    id="itemDescription"
+                    rows="4"
+                    placeholder="Write item details..."
+                ></textarea>
+
+            </div>
+
+            <!-- SUBMIT BUTTON -->
+            <div class="form-group full-width">
+
+                <button type="submit" id="submitButton">
+
+                    <span id="buttonText">Submit Report</span>
+
+                    <span
+                        id="loadingSpinner"
+                        class="spinner"
+                        hidden
+                    ></span>
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </main>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
